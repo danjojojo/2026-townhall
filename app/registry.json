@@ -1,0 +1,342 @@
+{
+  "archetypes": [
+    {
+      "id": "netrunner",
+      "code": "NR",
+      "title": "Overclocked Full-Stack Netrunner",
+      "role": "Developer",
+      "description": "You build first and ask questions later. Code is your native language.",
+      "prophecies": [
+        "A merge conflict approaches, but it will resolve in your favor.",
+        "The bug you ignore today will introduce itself at 2 a.m.",
+        "Your next refactor will delete more code than it adds, and everyone will cheer.",
+        "Ship the small thing. The big thing is still in your branch.",
+        "A stranger's forum answer will save your sprint.",
+        "Beware the quick fix. It has a long memory.",
+        "The terminal you open tonight will open a door you did not expect.",
+        "Your code will outlive your coffee, and possibly your employer.",
+        "A variable name you chose in haste will soon haunt a stranger.",
+        "Today's hack becomes tomorrow's architecture. Choose it kindly.",
+        "Someone will say \"it works on my machine.\" It will not be you, this time.",
+        "A rubber duck holds the answer you seek. Speak to it.",
+        "The feature you fear is only three functions in a trench coat.",
+        "Your commit message will be read by a future you. Be kind to them.",
+        "A green build awaits you at the end of a very red afternoon.",
+        "You will soon learn a framework that will be obsolete by spring. Learn it anyway.",
+        "Delete the dead code. It cannot hurt you now, and neither can its ghost.",
+        "The deploy you dread will be the one that goes quietly.",
+        "An off-by-one error is stalking your loop. Count again.",
+        "Your side project will find its user, and the user will find a bug.",
+        "Do not trust the comment that says \"temporary.\"",
+        "A careful read of the docs will reward you with ten minutes of silence.",
+        "The pull request you open at dusk will be approved by dawn.",
+        "Your best work this week will be the lines you did not write.",
+        "A strange stack trace holds the answer. Read it from the bottom.",
+        "You will soon conquer the thing that has defeated you for a month.",
+        "Great speed comes to those who stop refreshing the page.",
+        "The tab you have kept open for three weeks is trying to tell you something.",
+        "Keep your abstractions few and your naming honest.",
+        "A new language will call to you. Answer on weekends only."
+      ]
+    },
+    {
+      "id": "grid_warden",
+      "code": "GW",
+      "title": "Zero-Downtime Grid Warden",
+      "role": "DevOps / Infrastructure",
+      "description": "You keep the lights on, and you've automated everything you can.",
+      "prophecies": [
+        "The pager will stay silent this week. Do not tempt it.",
+        "A forgotten certificate approaches expiry. Renew it before it renews you.",
+        "Your backups are only as real as your last restore test.",
+        "The server nobody dares to reboot will outlast us all.",
+        "A calm dashboard is the loudest compliment you will receive.",
+        "Automate the thing you did by hand twice. The third time is a trap.",
+        "The outage you fear is smaller than the one you ignore.",
+        "A rollback will soon save a Friday afternoon.",
+        "A rogue config file hides in plain sight. Diff it.",
+        "Sleep is a resource. Provision it with care.",
+        "The cloud bill arrives. It is not what you hoped, but it is what you earned.",
+        "Your logs know the truth. Read them before the meeting.",
+        "A single point of failure sits among your friends. Introduce it to a replica.",
+        "Patience: the pipeline will finish, and it will be green.",
+        "Uptime is a promise. Keep it, and say little.",
+        "A container will escape its limits. Give it a smaller box.",
+        "Autoscale your ambitions, not your expenses.",
+        "The alert that cries wolf will soon cry something real. Tune it.",
+        "An old cron job will awaken and ask where you have been.",
+        "Document the runbook while the world is calm.",
+        "Someone will ask for production access. Smile, and read the policy.",
+        "The DNS is always the culprit. Check it first, check it last.",
+        "Fortune favors the team that tests its failover on a quiet day.",
+        "A disk is quietly filling. Find it before it finds you.",
+        "You will soon receive thanks for something that did not happen.",
+        "The best deploy is boring. Pursue boredom with passion.",
+        "A midnight page will teach you what a month of calm could not.",
+        "Keep your secrets out of the repo, and your repo out of trouble.",
+        "Even the sturdiest grid bends. Plan the shape of its breaking.",
+        "The Warden who sleeps well has built something worth sleeping on."
+      ]
+    },
+    {
+      "id": "black_ice",
+      "code": "BI",
+      "title": "Zero-Trust Black ICE",
+      "role": "Security / QA",
+      "description": "You assume everything is broken or hostile, and you're usually right.",
+      "prophecies": [
+        "Trust no input, not even the one you wrote yourself.",
+        "A vulnerability hides in the dependency you updated last.",
+        "The edge case you skipped is waiting by the door.",
+        "You will soon find a bug that has lived here longer than you.",
+        "The password \"admin123\" still lives. Find it and end it.",
+        "Your test suite will catch what your confidence missed.",
+        "A stranger probes your defenses tonight. Let them find only locked doors.",
+        "Rotate your keys before the keys rotate you.",
+        "The bug you cannot reproduce is the one that matters most.",
+        "A permission set too wide invites a guest you did not invite.",
+        "Log everything. Trust the log. Verify the log.",
+        "A single missing check will cost more than a hundred careful ones.",
+        "Someone will soon call your paranoia foresight.",
+        "The report you write will be ignored until it is not.",
+        "An unsanitized field stirs in the dark. Validate it.",
+        "Your threat model is incomplete. This is good news; you can still finish it.",
+        "Do not fear the breach. Fear the silence after it.",
+        "A forgotten staging server holds production secrets. Go find it.",
+        "The fix is small. The proof it works is large. Do both.",
+        "Someone will say \"it's internal only.\" Do not believe them.",
+        "A green checkmark deceives the careless and rewards the thorough.",
+        "You will soon be right about something, and no one will be happy.",
+        "Least privilege is a path. Walk it daily.",
+        "The phishing email will be well written. So are the best traps.",
+        "A race condition awaits its moment. Give it none.",
+        "Break it before the world does, and the world will thank you in silence.",
+        "Hope is not a security control. Write it down anyway.",
+        "The auditor approaches. Smile, for the logs are clean.",
+        "Every wall has a door. Your task is to know who holds the key.",
+        "In the end, the quiet system is the one you tested the hardest."
+      ]
+    },
+    {
+      "id": "fixer",
+      "code": "FX",
+      "title": "Synergy-Driven Fixer",
+      "role": "Product / Management",
+      "description": "You turn chaos into roadmaps and keep the crew shielded from the noise.",
+      "prophecies": [
+        "A vague request approaches. Turn it into a ticket before it turns into a fire.",
+        "The meeting that could have been an email will soon be rescheduled.",
+        "Someone will say \"just a small change.\" Reach for the scope document.",
+        "A stakeholder's silence is not agreement. Ask again, kindly.",
+        "Your roadmap will survive contact with reality, with minor injuries.",
+        "A deadline moves closer. Negotiate, do not panic.",
+        "The best deal this week is the one where everyone leaves slightly unhappy.",
+        "Your crew will soon thank you for something they never saw you stop.",
+        "A client calls with urgency. Translate it into priorities.",
+        "The backlog is a garden. Prune it before it grows wild.",
+        "Make the call you have postponed. Delay is also a decision.",
+        "A well-timed \"circle back\" will save you a week.",
+        "Trust the person who says \"I need more time.\" Trust more the one who says why.",
+        "Your next sprint will end gracefully, with only mild theatrics.",
+        "A bridge between two teams needs you tonight.",
+        "Say no to the third priority. The first two are asking for you.",
+        "A budget approaches. It brings gifts and chains in equal measure.",
+        "The demo will go well if you rehearse the failure first.",
+        "Someone will blame the process. Quietly improve it anyway.",
+        "A handshake deal is worth less than a sentence in writing.",
+        "You will soon turn a rival into an ally over a shared coffee.",
+        "Clarity is your currency. Spend it generously.",
+        "The one who defines \"done\" wins the project.",
+        "A change request will arrive wearing a friendly smile.",
+        "Protect your crew's focus as you would protect your own bank.",
+        "A forgotten dependency lives in someone else's calendar. Go find them.",
+        "The roadmap shifts. Hold it lightly and the crew will follow.",
+        "Your greatest feature is knowing who to ask.",
+        "In the end, the project that ships is the one someone dared to scope.",
+        "Fortune smiles on the Fixer who writes the meeting notes."
+      ]
+    },
+    {
+      "id": "skinweaver",
+      "code": "SW",
+      "title": "Pixel-Perfect Skinweaver",
+      "role": "UX / UI Design",
+      "description": "You see what users feel, and you can't unsee a misaligned button.",
+      "prophecies": [
+        "A misaligned pixel approaches. Only you will notice, and that is enough.",
+        "The client will ask for \"something more pop.\" Smile, and sharpen the contrast.",
+        "Whitespace is your oldest friend. Give it room.",
+        "A user will soon praise a detail you labored over in silence.",
+        "The perfect typeface exists. It is not the one you are using.",
+        "A button will be larger than your ego, and better for it.",
+        "Your prototype will be loved until a developer says \"technically.\"",
+        "An accessibility audit approaches. Meet it with calm hands.",
+        "The best design is the one nobody notices, until it is gone.",
+        "A color palette will arrive in a dream. Write it down.",
+        "You will soon remove a feature and the screen will breathe again.",
+        "The user is not lost. The interface is.",
+        "Spacing is a language. Speak it fluently.",
+        "An empty state holds more feeling than you know.",
+        "Do not fear the blank canvas. Fear the cluttered one.",
+        "A dark mode awaits, with its own opinions about your gray.",
+        "Someone will ask to make the logo bigger. Hold your ground gracefully.",
+        "Your design system will outlive three redesigns.",
+        "A micro-interaction you almost skipped will be the thing they remember.",
+        "Test it on a real phone, in real sunlight, with a real thumb.",
+        "The edge case is also a user. Design for them too.",
+        "Contrast is kindness. Offer it freely.",
+        "You will soon find joy in a pixel-perfect grid, and then in breaking it.",
+        "A stakeholder's favorite color will not be the right one. Guide them gently.",
+        "Handoff goes well when your files are named like poetry.",
+        "The loading state is a stage. Make it worth watching.",
+        "An icon with no label is a riddle. Spare your users the riddle.",
+        "A small animation will turn a good screen into a memorable one.",
+        "Listen to the user first, then to the mood board.",
+        "The Skinweaver who sketches by hand will find what the screen hides."
+      ]
+    }
+  ],
+  "attributes": [
+    {
+      "id": "velocity",
+      "label": "Velocity",
+      "alias": "Overclock"
+    },
+    {
+      "id": "resilience",
+      "label": "Resilience",
+      "alias": "Firewall"
+    },
+    {
+      "id": "precision",
+      "label": "Precision",
+      "alias": "Calibration"
+    },
+    {
+      "id": "influence",
+      "label": "Influence",
+      "alias": "Signal"
+    }
+  ],
+  "attributeMatrix": {
+    "netrunner": {
+      "velocity": 10,
+      "resilience": 5,
+      "precision": 7,
+      "influence": 3
+    },
+    "grid_warden": {
+      "velocity": 5,
+      "resilience": 10,
+      "precision": 7,
+      "influence": 3
+    },
+    "black_ice": {
+      "velocity": 4,
+      "resilience": 7,
+      "precision": 10,
+      "influence": 4
+    },
+    "fixer": {
+      "velocity": 5,
+      "resilience": 6,
+      "precision": 4,
+      "influence": 10
+    },
+    "skinweaver": {
+      "velocity": 5,
+      "resilience": 4,
+      "precision": 9,
+      "influence": 7
+    }
+  },
+  "answerMatrix": [
+    {
+      "A": "skinweaver",
+      "B": "netrunner",
+      "C": "black_ice",
+      "D": "fixer",
+      "E": "grid_warden"
+    },
+    {
+      "A": "grid_warden",
+      "B": "netrunner",
+      "C": "fixer",
+      "D": "black_ice",
+      "E": "skinweaver"
+    },
+    {
+      "A": "netrunner",
+      "B": "skinweaver",
+      "C": "grid_warden",
+      "D": "fixer",
+      "E": "black_ice"
+    },
+    {
+      "A": "fixer",
+      "B": "grid_warden",
+      "C": "skinweaver",
+      "D": "black_ice",
+      "E": "netrunner"
+    },
+    {
+      "A": "fixer",
+      "B": "netrunner",
+      "C": "skinweaver",
+      "D": "black_ice",
+      "E": "grid_warden"
+    }
+  ],
+  "questions": [
+    {
+      "prompt": "A new project kicks off. What do you do first?",
+      "options": [
+        "Sketch user flows and mood boards",
+        "Scaffold the repo and get something running",
+        "Threat-model and list everything that could go wrong",
+        "Meet stakeholders and lock down scope and timeline",
+        "Set up environments and the CI/CD pipeline"
+      ]
+    },
+    {
+      "prompt": "Production goes down at 2 a.m. What's your instinct?",
+      "options": [
+        "Open the dashboards, roll back, follow the runbook",
+        "Dig into the code to find the root cause",
+        "Update the client and manage the messaging",
+        "Check whether it's an attack or a breach",
+        "Wonder what error screen users are staring at right now"
+      ]
+    },
+    {
+      "prompt": "What's your ideal Friday afternoon?",
+      "options": [
+        "Merging a satisfying refactor",
+        "Nudging padding by 2px until it feels right",
+        "Watching a monitoring board with zero alerts",
+        "Closing the sprint after a happy client call",
+        "Finding a nasty bug nobody else noticed"
+      ]
+    },
+    {
+      "prompt": "What's your biggest pet peeve?",
+      "options": [
+        "\"Quick changes\" that were never scoped",
+        "Manual deployments",
+        "Inconsistent spacing and fonts",
+        "Unvalidated user input",
+        "Spaghetti code"
+      ]
+    },
+    {
+      "prompt": "How would your teammates describe you?",
+      "options": [
+        "\"Keeps everyone aligned\"",
+        "\"Just ships it\"",
+        "\"Has taste and an eye for detail\"",
+        "\"Paranoid, in a good way\"",
+        "\"Calm in a crisis\""
+      ]
+    }
+  ]
+}
